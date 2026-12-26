@@ -1,0 +1,59 @@
+.visor { display: grid; grid-template-columns: minmax(0, 1fr) clamp(320px, 25vw, 420px); grid-template-rows: auto auto; background: var(--noche-2); border-radius: var(--r); overflow: hidden; }
+.pantalla { position: relative; aspect-ratio: 16 / 9; max-height: max(410px, calc(100svh - 390px)); width: 100%; background: #000; overflow: hidden; }
+.pantalla video, .pantalla canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pantalla video { object-fit: cover; }
+.rotulo, .reloj { position: absolute; top: 14px; background: rgb(10 11 14 / 0.78); color: var(--claro); font-size: 14px; font-weight: 500; line-height: 1; padding: 8px 10px; border-radius: 3px; }
+.rotulo { left: 14px; }
+.reloj { right: 14px; min-width: 80px; text-align: center; }
+
+.control { grid-column: 1; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 12px 14px; }
+.play { width: 44px; height: 44px; border-radius: var(--r); background: var(--noche-3); display: grid; place-items: center; transition: background-color 0.16s ease, transform 0.16s var(--sale); }
+.play:active { transform: scale(0.95); }
+.play svg { width: 18px; height: 18px; fill: var(--claro); }
+.tiempo { position: relative; height: 44px; }
+.tiempo svg { width: 100%; height: 100%; fill: #56606b; }
+.roja { fill: #ff5247; }
+.cursor { position: absolute; inset-block: 0; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--claro); pointer-events: none; }
+.tiempo input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.tiempo:focus-within { outline: 3px solid var(--marca); outline-offset: 3px; border-radius: var(--r); }
+.capas { display: flex; gap: 4px; }
+.capas button { min-height: 44px; padding: 0 13px; border-radius: var(--r); font-size: 14px; font-weight: 500; color: var(--claro-suave); transition: background-color 0.16s ease, color 0.16s ease; }
+.capas button::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #56606b; transition: background-color 0.16s ease; }
+.capas button[aria-pressed="true"]::before { background: var(--marca); }
+.capas button[aria-pressed="true"] { background: var(--noche-3); color: var(--claro); }
+.capas button:disabled { opacity: 0.4; cursor: default; background: none; }
+
+.panel { grid-column: 2; grid-row: 1 / span 2; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 18px 14px 14px; }
+.cabeza { font-size: 15px; font-weight: 500; letter-spacing: 0; line-height: 1.2; color: var(--claro-suave); padding: 0 8px 10px; }
+.lista ul { display: grid; gap: 4px; }
+.evento { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; align-items: center; width: 100%; padding: 8px; border-radius: var(--r); transition: background-color 0.2s ease; }
+.evento img { width: 92px; height: 60px; object-fit: cover; border-radius: 3px; }
+.evento strong { display: block; font-size: 16px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+.detalle { display: block; margin-top: 4px; font-size: 14px; line-height: 1.35; color: var(--claro-suave); }
+.evento[data-activo="true"] { background: var(--noche-3); }
+.evento[data-activo="true"][data-tipo="alerta"] { background: var(--alerta); }
+.evento[data-activo="true"][data-tipo="alerta"] .detalle { color: #fff; }
+.camaras > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.camaras button { padding: 6px; border-radius: var(--r); font-size: 13px; line-height: 1.25; color: var(--claro-suave); transition: background-color 0.16s ease, color 0.16s ease; display: flex; flex-direction: column; gap: 7px; }
+.camaras img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 3px; }
+.camaras button[aria-pressed="true"] { background: var(--noche-3); color: var(--claro); }
+@media (hover: hover) and (pointer: fine) {
+  .play:hover { background: #333a44; }
+  .capas button:not(:disabled):hover { color: var(--claro); }
+  .evento:not([data-activo="true"]):hover, .camaras button:not([aria-pressed="true"]):hover { background: #1c2026; color: var(--claro); }
+}
+@media (max-width: 1080px) {
+  .visor { grid-template-columns: minmax(0, 1fr); }
+  .pantalla { max-height: none; }
+  .panel { grid-column: 1; grid-row: auto; padding-top: 10px; }
+}
+@media (max-width: 640px) {
+  .visor { margin-inline: calc(var(--m) * -1); border-radius: 0; }
+  .pantalla { aspect-ratio: 4 / 3; }
+  .control { grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; padding-inline: var(--m); }
+  .capas { grid-column: 1 / -1; }
+  .capas button { flex: 1 1 auto; padding-inline: 8px; text-align: center; white-space: nowrap; }
+  .panel { padding-inline: calc(var(--m) - 8px); padding-bottom: 20px; }
+  .rotulo { left: 10px; top: 10px; }
+  .reloj { right: 10px; top: 10px; }
+}

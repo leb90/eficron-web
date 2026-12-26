@@ -1,0 +1,14 @@
+.marco { position: absolute; color: var(--marca); }
+.alerta { color: #ff5247; }
+.esquina { position: absolute; width: clamp(var(--esq-min, 13px), 30%, 30px); height: auto; aspect-ratio: 1; overflow: visible; }
+.esquina[data-q="0"] { left: 0; top: 0; }
+.esquina[data-q="1"] { right: 0; top: 0; rotate: 90deg; }
+.esquina[data-q="2"] { right: 0; bottom: 0; rotate: 180deg; }
+.esquina[data-q="3"] { left: 0; bottom: 0; rotate: 270deg; }
+.texto { position: absolute; left: 0; bottom: calc(100% + 7px); background: var(--marca); color: var(--tinta); font-size: 13px; font-weight: 600; line-height: 1; padding: 5px 7px; border-radius: 3px; white-space: nowrap; }
+.abajo { bottom: auto; top: calc(100% + 7px); }
+.derecha { left: auto; right: 0; }
+.alerta .texto { background: var(--alerta); color: #fff; }
+/* El encuadre se cierra sobre la persona cuando su foto entra en pantalla. */
+:global(.js) :global([data-r]) .marco { opacity: 0; scale: 1.35; }
+:global(.js) :global([data-r].ya) .marco { opacity: 1; scale: 1; transition: opacity 0.3s ease, scale 0.65s var(--sale); transition-delay: calc(0.45s + var(--n) * 0.14s); }

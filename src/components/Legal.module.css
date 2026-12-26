@@ -1,0 +1,21 @@
+.legal { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(40px, 5vw, 80px) clamp(32px, 5vw, 96px); padding-block: clamp(48px, 5vw, 88px) var(--aire); }
+.legal h1 { grid-column: 1 / -1; font-size: clamp(1.625rem, 1.1rem + 2.1vw, 3rem); line-height: 1.06; max-width: 24em; }
+.legal nav { position: sticky; top: 104px; align-self: start; font-size: 1rem; }
+.legal nav h2 { font-size: 1rem; font-weight: 500; letter-spacing: 0; color: var(--suave); margin-bottom: 8px; }
+.legal nav a { display: block; padding: 6px 0; line-height: 1.35; text-decoration: none; transition: color 0.16s ease; }
+.texto { max-width: 44rem; }
+.previos { display: grid; gap: 6px; }
+.texto section { margin-top: clamp(44px, 4.4vw, 68px); }
+.texto h2 { font-size: clamp(1.375rem, 1.15rem + 0.8vw, 1.75rem); line-height: 1.12; margin-bottom: 16px; }
+.texto section p + p, .texto section ul, .texto section ul + p { margin-top: 14px; }
+.texto ul { display: grid; gap: 12px; }
+.texto li { padding-left: 22px; position: relative; }
+.texto li::before { content: ""; position: absolute; left: 0; top: 0.58em; width: 8px; height: 8px; border-radius: 50%; background: var(--marca-honda); }
+.texto strong { font-weight: 600; }
+.texto a { overflow-wrap: anywhere; }
+@media (hover: hover) and (pointer: fine) { .legal nav a:hover { color: var(--marca-honda); } }
+@media (max-width: 960px) {
+  .legal { grid-template-columns: minmax(0, 1fr); }
+  .legal nav { position: static; }
+  .legal nav a { padding: 11px 0; }
+}

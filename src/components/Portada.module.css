@@ -1,0 +1,15 @@
+.portada { padding-bottom: clamp(72px, 7vw, 112px); }
+.frente { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 72px); align-items: end; padding-block: clamp(20px, 2.4vw, 40px) clamp(22px, 2.2vw, 36px); }
+.frente h1 { font-size: var(--t-hero); line-height: 0.98; letter-spacing: -0.042em; text-wrap: nowrap; }
+.lado { max-width: 36rem; justify-self: end; }
+.acciones { display: flex; align-items: center; gap: 28px; margin-top: 18px; }
+.notas { display: flex; justify-content: space-between; gap: 8px 40px; flex-wrap: wrap; margin-top: 16px; font-size: 1rem; line-height: 1.45; color: var(--claro-suave); }
+.marcas { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 14px clamp(24px, 4vw, 72px); margin-top: clamp(64px, 6vw, 96px); font-size: var(--t-guia); letter-spacing: -0.012em; }
+.marcas ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; }
+.marcas li { font-size: clamp(1.75rem, 1.2rem + 1.9vw, 3rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1; }
+@media (max-width: 860px) {
+  .frente { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-top: 20px; }
+  .lado { justify-self: start; }
+  .marcas { grid-template-columns: minmax(0, 1fr); }
+  .marcas ul { justify-content: flex-start; }
+}

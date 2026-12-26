@@ -1,0 +1,17 @@
+.partners { background: var(--marca); color: var(--tinta); padding-block: clamp(80px, 9vw, 144px); }
+.partners :focus-visible { outline-color: var(--tinta); }
+.cuerpo { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(40px, 5vw, 88px); }
+.lado { display: grid; gap: 26px; align-content: start; justify-items: start; }
+.partners dl { display: grid; grid-template-columns: 1fr 1fr; gap: 28px clamp(20px, 3vw, 56px); align-content: end; }
+.partners dt { font-size: clamp(4.5rem, 1.5rem + 9.4vw, 11rem); font-weight: 600; letter-spacing: -0.065em; line-height: 0.8; margin-left: -0.05em; }
+.partners dd { margin: 24px 0 0; max-width: 20rem; line-height: 1.4; }
+.nota { grid-column: 1 / -1; }
+/* En el teléfono las cifras van antes del botón. */
+@media (max-width: 960px) {
+  .cuerpo { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .lado { display: contents; }
+  .partners :global(.guia) { margin-top: 24px; }
+  .partners dl { margin-block: 52px 44px; }
+  .accion { order: 1; justify-self: start; }
+  .nota { order: 2; margin-top: 32px; }
+}

@@ -1,0 +1,20 @@
+.cierre { padding-block: clamp(72px, 7vw, 120px) 28px; }
+.final { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px clamp(28px, 4vw, 72px); align-items: end; margin-bottom: clamp(88px, 10vw, 168px); }
+.final h2 { font-size: clamp(1.75rem, 1rem + 3.3vw, 4.5rem); line-height: 1; letter-spacing: -0.042em; text-wrap: nowrap; }
+.acciones { display: flex; align-items: center; gap: 28px; margin-top: 28px; }
+.columnas { display: grid; grid-template-columns: minmax(0, 5fr) repeat(3, minmax(0, 2.4fr)); gap: 40px clamp(24px, 3vw, 56px); font-size: 1rem; }
+.columnas h2 { font-size: 1rem; font-weight: 500; letter-spacing: 0; line-height: 1.5; color: var(--claro-suave); }
+.columnas :is(nav, div) { display: grid; align-content: start; justify-items: start; gap: 2px; }
+.columnas a { text-decoration: none; padding: 6px 0; line-height: 1.35; overflow-wrap: anywhere; transition: color 0.16s ease; }
+.empresa { max-width: 27rem; }
+.gigante { width: 100%; height: auto; margin-top: clamp(72px, 8vw, 136px); }
+.fin { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 40px; margin-top: clamp(28px, 3vw, 48px); font-size: 15px; color: var(--claro-suave); }
+.fin a { text-underline-offset: 0.2em; }
+@media (hover: hover) and (pointer: fine) { .columnas a:hover, .fin a:hover { color: var(--marca); } }
+@media (max-width: 960px) {
+  .final { grid-template-columns: minmax(0, 1fr); }
+  .columnas { grid-template-columns: 1fr 1fr; }
+  .empresa { grid-column: 1 / -1; }
+  .columnas a { padding: 10px 0; }
+}
+@media (max-width: 420px) { .final h2 { font-size: clamp(1.5rem, 7.6vw, 2rem); } }

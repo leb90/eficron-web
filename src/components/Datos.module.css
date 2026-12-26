@@ -1,0 +1,8 @@
+.datos { background: var(--papel-2); padding-block: var(--aire); }
+.cuerpo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 5vw, 96px); }
+.lado { display: grid; gap: 24px; align-content: start; }
+.datos dl { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 4.4vw, 76px) clamp(28px, 3.4vw, 60px); }
+.datos dt { font-size: var(--t-sub); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+.datos dd { margin: 12px 0 0; max-width: 28rem; }
+@media (max-width: 960px) { .cuerpo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .datos dl { grid-template-columns: minmax(0, 1fr); gap: 32px; } }

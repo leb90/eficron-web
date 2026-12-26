@@ -1,0 +1,29 @@
+.regla { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4vw, 72px); align-items: stretch; }
+.pantalla { position: relative; aspect-ratio: 16 / 10; background: #000; border-radius: var(--r); overflow: hidden; }
+.pantalla video, .pantalla canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pantalla video { object-fit: cover; }
+.rotulo { position: absolute; left: 14px; top: 14px; background: rgb(10 11 14 / 0.78); color: var(--claro); font-size: 14px; font-weight: 500; line-height: 1; padding: 8px 10px; border-radius: 3px; }
+.esquina { position: absolute; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; display: grid; place-items: center; cursor: grab; touch-action: none; }
+.esquina::after { content: ""; width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 5px solid var(--tinta); box-sizing: content-box; transition: transform 0.18s var(--sale); }
+.esquina:active { cursor: grabbing; }
+.esquina:active::after { transform: scale(1.25); }
+.lado { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
+.frase { font-size: clamp(1.5rem, 1.1rem + 1.45vw, 2.25rem); line-height: 1.42; letter-spacing: -0.022em; font-weight: 500; text-wrap: wrap; }
+.frase select { appearance: none; field-sizing: content; background: var(--noche-3); color: var(--marca); border: 0; border-radius: var(--r); padding: 0.06em 0.36em; font-weight: 600; cursor: pointer; transition: background-color 0.16s ease; }
+.frase option { background: var(--noche-2); color: var(--claro); font-size: 1rem; }
+.junto { white-space: nowrap; }
+.estado { font-size: var(--t-guia); font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; padding: 20px 22px; border-radius: var(--r); background: var(--noche-3); color: var(--claro); transition: background-color 0.2s ease; }
+.estado[data-estado="si"] { background: var(--alerta); color: #fff; }
+.nota { margin-top: 16px; font-size: 1rem; color: var(--claro-suave); }
+.nota button:disabled { opacity: 0; pointer-events: none; }
+@media (hover: hover) and (pointer: fine) {
+  .frase select:hover { background: #333a44; }
+  .esquina:hover::after { transform: scale(1.15); }
+}
+@media (max-width: 960px) {
+  .regla { grid-template-columns: minmax(0, 1fr); }
+  .lado { gap: 28px; }
+}
+@media (max-width: 640px) {
+  .pantalla { margin-inline: calc(var(--m) * -1); border-radius: 0; aspect-ratio: 4 / 3.4; }
+}

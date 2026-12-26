@@ -1,0 +1,26 @@
+.rubros { padding-block: var(--aire); }
+.cabeza { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px clamp(28px, 4vw, 72px); align-items: end; margin-bottom: clamp(36px, 4vw, 64px); }
+.mosaico { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(48px, 4.6vw, 80px) clamp(16px, 1.6vw, 28px); }
+.mosaico li { grid-column: span 4; }
+.mosaico li:nth-child(1), .mosaico li:nth-child(7) { grid-column: span 7; }
+.mosaico li:nth-child(2), .mosaico li:nth-child(6) { grid-column: span 5; }
+.vista { container-type: size; position: relative; height: clamp(230px, 24vw, 420px); overflow: hidden; background: var(--noche-2); border-radius: var(--r); }
+.mosaico li:nth-child(-n + 2) .vista, .mosaico li:nth-child(n + 6) .vista { height: clamp(260px, 31vw, 560px); }
+/* La foto y sus encuadres se recortan juntos: el marco cubre como object-fit y conserva las coordenadas. */
+.cuadro { --w: max(100cqw, 177.78cqh); position: absolute; width: var(--w); height: calc(var(--w) * 0.5625); left: calc((100cqw - var(--w)) * var(--foco) / 100); top: calc((100cqh - var(--w) * 0.5625) * 0.5); }
+.mosaico h3 { font-size: var(--t-sub); line-height: 1.12; margin-top: 20px; }
+.mosaico p { margin-top: 8px; max-width: 34rem; }
+.nota { margin-top: 36px; font-size: 1rem; color: var(--suave); }
+@media (max-width: 960px) {
+  .mosaico li:nth-child(n) { grid-column: span 6; }
+  .mosaico li:nth-child(1) { grid-column: 1 / -1; }
+  .mosaico li:nth-child(n + 2) .vista { height: 34vw; }
+  .mosaico li:nth-child(1) .vista { height: 50vw; }
+}
+@media (max-width: 760px) {
+  .cabeza { grid-template-columns: minmax(0, 1fr); }
+  .mosaico { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .mosaico li:nth-child(n) { grid-column: auto; }
+  .mosaico li:nth-child(n) .vista { height: 64vw; margin-inline: calc(var(--m) * -1); border-radius: 0; }
+  .mosaico li:nth-child(3n + 1) .vista { height: 56vw; }
+}

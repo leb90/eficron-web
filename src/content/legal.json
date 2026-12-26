@@ -1,0 +1,618 @@
+{
+ "es": {
+  "terms": {
+   "titulo": "Términos y Condiciones del Servicio",
+   "previos": [
+    "Fecha de vigencia: 26 de diciembre de 2026",
+    "Contacto: support@eficron.com",
+    "Estos Términos regulan el acceso y uso de la plataforma SaaS B2B de analítica de video con IA de Eficron."
+   ],
+   "secciones": [
+    {
+     "id": "identity",
+     "titulo": "1. Identidad del proveedor y objeto",
+     "bloques": [
+      {
+       "p": "Estos Términos y Condiciones (\"Términos\") regulan el acceso y uso de la plataforma SaaS de analítica de video con inteligencia artificial Eficron (https://eficron.com y https://app.eficron.com, el \"Servicio\"), operada por CHALLENPAY LLC, una sociedad de responsabilidad limitada constituida en Delaware, EE.UU., con domicilio en 16192 Coastal Highway, Lewes, Delaware 19958, USA (operando comercialmente bajo el nombre Eficron; en adelante, \"Eficron\" o \"la Compañía\")."
+      },
+      {
+       "p": "El Servicio es exclusivamente B2B (para comercios, empresas y organizaciones). Al crear una cuenta, suscribirse o conectar cámaras, el representante declara tener facultades suficientes para obligar a la empresa cliente (\"Cliente\")."
+      }
+     ]
+    },
+    {
+     "id": "scope",
+     "titulo": "2. Alcance del Servicio y naturaleza probabilística de la IA",
+     "bloques": [
+      {
+       "p": "Eficron analiza imágenes provenientes de cámaras de seguridad existentes del Cliente mediante modelos de inteligencia artificial para generar alertas, eventos y métricas operativas."
+      },
+      {
+       "ul": [
+        "Sin garantías de detección: la analítica por IA es probabilística y puede producir falsas alarmas (falsos positivos) o no detectar eventos reales (falsos negativos) por iluminación, ángulo, conectividad, calidad de video o límites propios de los modelos.",
+        "No reemplaza seguridad ni seguros: Eficron es una herramienta complementaria de apoyo operativo. No reemplaza vigilancia física, centrales de monitoreo profesional, sistemas de alarma certificados, fuerzas de seguridad ni pólizas de seguro.",
+        "Revisión humana obligatoria: ninguna alerta ni respuesta del asistente IA constituye prueba única, dictamen legal ni base suficiente para sanciones laborales o decisiones disciplinarias sin revisión humana independiente por parte del Cliente."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "billing",
+     "titulo": "3. Planes, precios y facturación recurrente (Stripe — USD)",
+     "bloques": [
+      {
+       "p": "El cobro del Servicio es 100% directo a CHALLENPAY LLC en dólares estadounidenses (USD) a través de Stripe."
+      },
+      {
+       "p": "Planes vigentes (referencia): Starter US$79/mes; Pro US$119/mes; Business US$199/mes; add-ons US$20/mes por módulo/paquete adicional según checkout. Modalidad mensual o anual según lo seleccionado al contratar. La modalidad anual se cotiza en US$790, US$1.190 y US$1.990 respectivamente (2 meses bonificados)."
+      },
+      {
+       "ul": [
+        "Renovación automática: las suscripciones se renuevan automáticamente al inicio de cada período mensual o anual, salvo cancelación previa desde el Billing Portal de Stripe (ver /refunds).",
+        "Cambios de tarifa: Eficron podrá actualizar precios con un preaviso mínimo de 30 días corridos por email antes del próximo ciclo de renovación.",
+        "Impuestos: los precios no incluyen impuestos locales, retenciones, IVA a servicios digitales ni percepciones aplicables en el país del Cliente, los cuales corren exclusivamente por cuenta del Cliente.",
+        "Suspensión y baja por mora: si un cobro falla, Stripe realizará reintentos automáticos. Transcurridos 7 días desde el vencimiento impago, Eficron podrá suspender el acceso y el procesamiento de cámaras. Transcurridos 30 días de mora, podrá dar de baja la cuenta y eliminar los datos almacenados conforme a /privacy."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acceptable-use",
+     "titulo": "4. Uso aceptable y obligaciones del Cliente",
+     "bloques": [
+      {
+       "p": "El Cliente declara y garantiza que es propietario o cuenta con autorización legal vigente sobre las cámaras, DVR/NVR y red conectados al Servicio."
+      },
+      {
+       "ul": [
+        "Prohibiciones estrictas: no conectará cámaras ubicadas en baños, vestuarios, duchas, lactarios, enfermerías ni zonas privadas de descanso; mantendrá el audio ambiental desactivado; no filmará vía pública ni propiedades linderas más allá de lo estrictamente indispensable; y no utilizará el Servicio para reconocimiento facial, biometría ni extracción de datos sensibles (salud, etnia, religión, afiliación sindical, menores).",
+        "Cumplirá con todas las leyes aplicables en su jurisdicción en materia de videovigilancia, protección de datos personales y derecho laboral (incluyendo cartelería visible y notificación escrita previa al personal).",
+        "El incumplimiento de esta sección faculta a Eficron a suspender o terminar el Servicio de forma inmediata sin derecho a reembolso."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ip",
+     "titulo": "5. Propiedad intelectual y mejora del Servicio",
+     "bloques": [
+      {
+       "p": "Eficron conserva todos los derechos sobre la plataforma, código, interfaces, modelos y marcas. El Cliente conserva la titularidad de sus videos y datos comerciales."
+      },
+      {
+       "p": "Eficron podrá utilizar métricas agregadas y anonimizadas (que no permitan identificar personas ni comercios) para mejorar búsquedas, plantillas y rendimiento de la plataforma, sin cruzar datos identificables entre clientes ni entrenar modelos públicos de terceros. El Cliente puede solicitar opt-out de este análisis agregado escribiendo a support@eficron.com."
+      }
+     ]
+    },
+    {
+     "id": "liability",
+     "titulo": "6. Exclusión de garantías y limitación de responsabilidad",
+     "bloques": [
+      {
+       "p": "En la máxima medida permitida por la ley aplicable, el Servicio se provee \"tal como está\" (\"AS IS\") y \"según disponibilidad\" (\"AS AVAILABLE\"), sin garantías implícitas de comerciabilidad, idoneidad para un fin particular ni disponibilidad ininterrumpida."
+      },
+      {
+       "p": "En ningún caso Eficron, sus socios, directores, empleados o proveedores serán responsables por daños indirectos, incidentales, especiales, punitivos, lucro cesante, pérdidas por robos o siniestros no detectados, ni por reclamos laborales o administrativos derivados del uso del Servicio por el Cliente."
+      },
+      {
+       "p": "La responsabilidad total y acumulada de Eficron frente al Cliente por cualquier causa quedará limitada al monto efectivamente pagado por el Cliente a Eficron durante los 12 meses anteriores al hecho que origine el reclamo."
+      }
+     ]
+    },
+    {
+     "id": "indemnity",
+     "titulo": "7. Indemnidad",
+     "bloques": [
+      {
+       "p": "El Cliente mantendrá indemne a CHALLENPAY LLC (Eficron) y a sus partners autorizados frente a cualquier reclamo, multa o demanda de empleados, visitantes, clientes o autoridades (incluyendo la AAIP en Argentina) derivada de: (a) falta de cartelería o aviso al personal, (b) conexión de cámaras en zonas prohibidas o captura de audio, o (c) decisiones laborales basadas en alertas del Servicio."
+      }
+     ]
+    },
+    {
+     "id": "law",
+     "titulo": "8. Ley aplicable y resolución de disputas",
+     "bloques": [
+      {
+       "p": "Estos Términos se rigen por las leyes del Estado de Delaware, Estados Unidos de América, sin aplicar normas de conflicto de leyes. Toda disputa se resolverá ante los tribunales estatales o federales de Delaware."
+      }
+     ]
+    },
+    {
+     "id": "contact",
+     "titulo": "9. Contacto",
+     "bloques": [
+      {
+       "p": "Soporte y notificaciones legales: support@eficron.com — CHALLENPAY LLC, 16192 Coastal Highway, Lewes, DE 19958, USA."
+      }
+     ]
+    }
+   ]
+  },
+  "privacy": {
+   "titulo": "Política de Privacidad y Anexo de Tratamiento de Datos (DPA — Ley 25.326)",
+   "previos": [
+    "Fecha de vigencia: 26 de diciembre de 2026",
+    "Contacto: support@eficron.com",
+    "Esta Política explica cómo se tratan los datos personales vinculados al Servicio Eficron."
+   ],
+   "secciones": [
+    {
+     "id": "who",
+     "titulo": "1. Quiénes somos",
+     "bloques": [
+      {
+       "p": "Esta Política explica cómo CHALLENPAY LLC (16192 Coastal Highway, Lewes, Delaware 19958, USA, operando comercialmente como Eficron — https://eficron.com, support@eficron.com) trata los datos personales vinculados al Servicio."
+      }
+     ]
+    },
+    {
+     "id": "roles",
+     "titulo": "2. Roles de tratamiento (Responsable vs. Encargado)",
+     "bloques": [
+      {
+       "ul": [
+        "Datos de cuenta y facturación del Cliente: Eficron actúa como Responsable respecto de los datos de contacto, cuenta y facturación de la empresa cliente. Los pagos con tarjeta son procesados por Stripe; Eficron no almacena números completos de tarjeta ni códigos CVV.",
+        "Imágenes, video y alertas de las cámaras del Cliente: el Cliente (comercio o empresa) es el único Responsable de la base de datos de videovigilancia. CHALLENPAY LLC (Eficron) actúa exclusivamente como Encargado de tratamiento por cuenta y orden del Cliente (Ley 25.326 de Argentina, art. 25), procesando las imágenes solo para prestar el Servicio.",
+        "Partners / Instaladores locales: si un partner autorizado interviene en la configuración o soporte técnico L1, actúa como subencargado autorizado sujeto a deberes estrictos de confidencialidad."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "data",
+     "titulo": "3. Qué datos se procesan",
+     "bloques": [
+      {
+       "ul": [
+        "Datos de cuenta: nombre, email, teléfono de alertas (WhatsApp/email), razón social y estado de suscripción.",
+        "Datos de cámaras: frames/fragmentos de video enviados por las cámaras conectadas, clips de alertas generados, descripciones textuales de eventos y registros técnicos del sistema.",
+        "Qué NO se procesa por defecto: Eficron desactiva el audio en la ingesta y prohíbe el reconocimiento facial, la extracción de plantillas biométricas y la inferencia de datos sensibles."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "subprocessors",
+     "titulo": "4. Subencargados y transferencia internacional de datos",
+     "bloques": [
+      {
+       "p": "Para prestar el Servicio, Eficron utiliza proveedores de infraestructura y tecnología de primer nivel (\"Subencargados\"):"
+      },
+      {
+       "ul": [
+        "Alojamiento y cómputo en la nube: Amazon Web Services (AWS), Estados Unidos.",
+        "Pagos: Stripe, Inc.",
+        "Envío de alertas: WhatsApp Business / Meta (sujeto a sus propios términos) y proveedor de email transaccional.",
+        "APIs de IA: Eficron no vende imágenes ni las utiliza para entrenar modelos públicos de terceros.",
+        "Transferencia internacional (Argentina — Ley 25.326, art. 12): el Cliente reconoce y autoriza que las imágenes y clips se procesen en servidores ubicados en Estados Unidos. Para operaciones sujetas a la Ley 25.326 de Argentina, este Anexo incorpora las cláusulas contractuales modelo de transferencia internacional de la AAIP (Disposición 60-E/2016)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "retention",
+     "titulo": "5. Plazos de retención y borrado (principio de minimización)",
+     "bloques": [
+      {
+       "ul": [
+        "Frames enviados a inferencia IA: efímeros; se eliminan de inmediato tras el análisis.",
+        "Clips de alertas y descripciones textuales identificables: se conservan por 15 días incluidos en todos los planes, ampliables a 30, 60 o 90 días según el plan o add-on de retención extendida contratado, y luego se eliminan automáticamente, salvo conservación puntual solicitada por el Cliente ante un incidente o requerimiento judicial.",
+        "Métricas agregadas anonimizadas: estadísticas sin vínculo con personas identificables podrán conservarse para reportes históricos y mejora del Servicio.",
+        "Baja del Servicio: al cancelarse o terminarse la cuenta, los clips y datos asociados se eliminan definitivamente en un plazo máximo de 30 días."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "security",
+     "titulo": "6. Seguridad de la información",
+     "bloques": [
+      {
+       "p": "Eficron implementa cifrado en tránsito (TLS) y en reposo, control de acceso por mínimo privilegio, aislamiento lógico entre clientes y registro de accesos. En caso de incidente de seguridad que afecte datos personales bajo custodia de Eficron, se notificará al Cliente sin demora indebida (objetivo: dentro de las 48–72 horas de confirmado)."
+      }
+     ]
+    },
+    {
+     "id": "customer-duties",
+     "titulo": "7. Obligaciones del Cliente (Anexo Ley 25.326 / Videovigilancia)",
+     "bloques": [
+      {
+       "p": "Antes de activar cualquier cámara, el Cliente se obliga bajo su exclusiva responsabilidad a:"
+      },
+      {
+       "ul": [
+        "Colocar cartelería visible en accesos y zonas filmadas informando videovigilancia con análisis automático, identidad del Responsable, finalidad, canal de derechos y mención a la AAIP (Disposición DNPDP 10/2015).",
+        "Entregar y recabar notificación escrita firmada por su personal detallando zonas filmadas, finalidades reales (seguridad y/o control operativo), análisis por IA, plazos de borrado y acceso (Ley de Contrato de Trabajo 20.744, arts. 70–72).",
+        "Verificar la inscripción de la base de datos de videovigilancia ante la AAIP si correspondiere.",
+        "Excluir baños, vestuarios, zonas privadas y grabación de audio."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rights",
+     "titulo": "8. Derechos de los titulares y contacto",
+     "bloques": [
+      {
+       "p": "Las personas filmadas pueden ejercer sus derechos de acceso, rectificación, actualización o supresión directamente ante el Cliente (Responsable). Eficron asistirá técnicamente al Cliente para cumplir dichos pedidos."
+      },
+      {
+       "p": "Contacto de privacidad de Eficron: support@eficron.com."
+      },
+      {
+       "p": "En Argentina, la Agencia de Acceso a la Información Pública (AAIP) es el órgano de control de la Ley 25.326."
+      }
+     ]
+    }
+   ]
+  },
+  "refunds": {
+   "titulo": "Política de Cancelación, Reembolsos y Disputas",
+   "previos": [
+    "Fecha de vigencia: 26 de diciembre de 2026",
+    "Contacto: support@eficron.com",
+    "Esta Política describe cómo cancelar suscripciones B2B de Eficron, cuándo aplican reembolsos y cómo se gestionan las disputas de facturación."
+   ],
+   "secciones": [
+    {
+     "id": "entity",
+     "titulo": "1. Entidad cobradora y contacto",
+     "bloques": [
+      {
+       "p": "Todos los cargos por suscripciones de Eficron (https://eficron.com) son procesados en dólares estadounidenses (USD) por CHALLENPAY LLC (operando bajo el nombre comercial Eficron), 16192 Coastal Highway, Lewes, Delaware 19958, USA, mediante Stripe."
+      },
+      {
+       "p": "Soporte de facturación: support@eficron.com."
+      }
+     ]
+    },
+    {
+     "id": "cancel",
+     "titulo": "2. Cancelación en 1 clic — sin permanencia",
+     "bloques": [
+      {
+       "ul": [
+        "Sin contratos de permanencia ni penalidades: el Cliente puede cancelar su suscripción en cualquier momento, con un clic desde el Billing Portal de Stripe disponible en app.eficron.com (o solicitándolo por email a support@eficron.com).",
+        "Efecto de la cancelación: la cancelación detiene las renovaciones futuras de inmediato. El Cliente mantiene acceso completo al Servicio hasta el último día del ciclo mensual o anual ya pagado."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "refunds",
+     "titulo": "3. Política de reembolsos",
+     "bloques": [
+      {
+       "ul": [
+        "Suscripciones mensuales y add-ons (Starter US$79, Pro US$119, Business US$199, add-on US$20): se cobran por adelantado al inicio de cada ciclo. Una vez iniciado el período mensual, los cargos no son reembolsables de forma proporcional por días no utilizados.",
+        "Excepciones con reembolso aprobado: Eficron emitirá reembolso total o proporcional si existiera: (1) un cobro duplicado o error técnico de facturación verificable; (2) una interrupción crítica del Servicio imputable exclusivamente a Eficron que impida el uso de la plataforma durante más de 7 días corridos sin solución tras haber sido reportada a support@eficron.com.",
+        "Suscripciones anuales: el Cliente podrá solicitar reembolso total dentro de los primeros 14 días corridos desde la contratación inicial si el Servicio no cumplió con las condiciones técnicas informadas y no hubo uso abusivo. Pasado ese plazo, podrá cancelar la renovación futura sin reembolso proporcional del año en curso.",
+        "Plazo de acreditación: los reembolsos aprobados se procesan a través de Stripe al mismo método de pago original y suelen acreditarse en 5 a 10 días hábiles según el banco emisor."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "disputes",
+     "titulo": "4. Manejo de disputas y contracargos (chargebacks)",
+     "bloques": [
+      {
+       "ul": [
+        "Si el Cliente no reconoce un cargo o tiene un inconveniente con el Servicio, debe escribir primero a support@eficron.com (tiempo objetivo de respuesta: 24 a 48 horas hábiles) para resolverlo de forma directa y rápida.",
+        "Si se inicia un contracargo (chargeback) ante el banco sin contacto previo, Eficron podrá suspender temporalmente la cuenta mientras dure la investigación y presentar ante Stripe la evidencia de contratación, aceptación de /terms y /refunds, logs de acceso y uso efectivo del Servicio."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "terms": {
+   "titulo": "Terms of Service",
+   "previos": [
+    "Effective date: December 26, 2026",
+    "Contact: support@eficron.com",
+    "These Terms govern access to and use of the Eficron B2B AI video analytics SaaS platform."
+   ],
+   "secciones": [
+    {
+     "id": "identity",
+     "titulo": "1. Provider identity and purpose",
+     "bloques": [
+      {
+       "p": "These Terms and Conditions (\"Terms\") govern access to and use of the Eficron artificial-intelligence video analytics SaaS platform (https://eficron.com and https://app.eficron.com, the \"Service\"), operated by CHALLENPAY LLC, a limited liability company organized in Delaware, United States, with its address at 16192 Coastal Highway, Lewes, Delaware 19958, USA (commercially operating under the name Eficron; hereinafter, \"Eficron\" or \"the Company\")."
+      },
+      {
+       "p": "The Service is exclusively B2B (for businesses, companies, and organizations). By creating an account, subscribing, or connecting cameras, the representative declares that they have sufficient authority to bind the customer company (\"Customer\")."
+      }
+     ]
+    },
+    {
+     "id": "scope",
+     "titulo": "2. Service scope and probabilistic nature of AI",
+     "bloques": [
+      {
+       "p": "Eficron analyzes images from the Customer's existing security cameras using artificial-intelligence models to generate alerts, events, and operational metrics."
+      },
+      {
+       "ul": [
+        "No detection guarantee: AI analytics is probabilistic and may produce false alarms (false positives) or fail to detect real events (false negatives) due to lighting, angle, connectivity, video quality, or inherent model limits.",
+        "Does not replace security or insurance: Eficron is a complementary operational support tool. It does not replace physical guarding, professional monitoring centers, certified alarm systems, law enforcement, or insurance policies.",
+        "Human review required: no alert or AI assistant response constitutes sole proof, a legal opinion, or a sufficient basis for employment sanctions or disciplinary decisions without independent human review by the Customer."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "billing",
+     "titulo": "3. Plans, prices, and recurring billing (Stripe — USD)",
+     "bloques": [
+      {
+       "p": "Service charges are billed 100% directly to CHALLENPAY LLC in United States dollars (USD) through Stripe."
+      },
+      {
+       "p": "Current reference plans: Starter US$79/month; Pro US$119/month; Business US$199/month; add-ons US$20/month per additional module/package as shown at checkout. Monthly or annual billing applies according to the option selected at purchase. Annual billing is priced at US$790, US$1,190, and US$1,990 respectively (2 months free)."
+      },
+      {
+       "ul": [
+        "Automatic renewal: subscriptions renew automatically at the start of each monthly or annual period unless cancelled in advance from the Stripe Billing Portal (see /refunds).",
+        "Price changes: Eficron may update prices with at least 30 calendar days' prior email notice before the next renewal cycle.",
+        "Taxes: prices do not include local taxes, withholdings, digital-service VAT, or similar charges applicable in the Customer's country, which are solely the Customer's responsibility.",
+        "Suspension and termination for non-payment: if a charge fails, Stripe will retry automatically. After 7 days from the unpaid due date, Eficron may suspend access and camera processing. After 30 days of delinquency, Eficron may terminate the account and delete stored data in accordance with /privacy."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acceptable-use",
+     "titulo": "4. Acceptable use and Customer obligations",
+     "bloques": [
+      {
+       "p": "The Customer represents and warrants that it owns, or holds current legal authorization over, the cameras, DVR/NVR equipment, and network connected to the Service."
+      },
+      {
+       "ul": [
+        "Strict prohibitions: the Customer will not connect cameras located in bathrooms, locker rooms, showers, lactation rooms, infirmaries, or private rest areas; will keep ambient audio disabled; will not film public roads or neighboring properties beyond what is strictly necessary; and will not use the Service for facial recognition, biometrics, or extraction of sensitive data (health, ethnicity, religion, union membership, minors).",
+        "The Customer will comply with all applicable laws in its jurisdiction regarding video surveillance, personal data protection, and labor law (including visible signage and prior written notice to staff).",
+        "Breach of this section entitles Eficron to suspend or terminate the Service immediately without a right to refund."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ip",
+     "titulo": "5. Intellectual property and Service improvement",
+     "bloques": [
+      {
+       "p": "Eficron retains all rights in the platform, code, interfaces, models, and trademarks. The Customer retains ownership of its videos and commercial data."
+      },
+      {
+       "p": "Eficron may use aggregated and anonymized metrics (that do not identify individuals or businesses) to improve search, templates, and platform performance, without cross-linking identifiable data between customers or training third-party public models. The Customer may request an opt-out of this aggregated analysis by writing to support@eficron.com."
+      }
+     ]
+    },
+    {
+     "id": "liability",
+     "titulo": "6. Disclaimer of warranties and limitation of liability",
+     "bloques": [
+      {
+       "p": "To the maximum extent permitted by applicable law, the Service is provided \"AS IS\" and \"AS AVAILABLE\", without implied warranties of merchantability, fitness for a particular purpose, or uninterrupted availability."
+      },
+      {
+       "p": "In no event will Eficron, its partners, directors, employees, or suppliers be liable for indirect, incidental, special, or punitive damages, lost profits, losses from undetected thefts or incidents, or labor or administrative claims arising from the Customer's use of the Service."
+      },
+      {
+       "p": "Eficron's total aggregate liability to the Customer for any cause is limited to the amount actually paid by the Customer to Eficron during the 12 months preceding the event giving rise to the claim."
+      }
+     ]
+    },
+    {
+     "id": "indemnity",
+     "titulo": "7. Indemnity",
+     "bloques": [
+      {
+       "p": "The Customer will hold CHALLENPAY LLC (Eficron) and its authorized partners harmless from any claim, fine, or demand by employees, visitors, customers, or authorities (including Argentina's AAIP) arising from: (a) lack of signage or notice to staff, (b) connection of cameras in prohibited areas or audio capture, or (c) employment decisions based on Service alerts."
+      }
+     ]
+    },
+    {
+     "id": "law",
+     "titulo": "8. Governing law and dispute resolution",
+     "bloques": [
+      {
+       "p": "These Terms are governed by the laws of the State of Delaware, United States of America, without regard to conflict-of-law rules. Any dispute will be resolved in the state or federal courts of Delaware."
+      }
+     ]
+    },
+    {
+     "id": "contact",
+     "titulo": "9. Contact",
+     "bloques": [
+      {
+       "p": "Support and legal notices: support@eficron.com — CHALLENPAY LLC, 16192 Coastal Highway, Lewes, DE 19958, USA."
+      }
+     ]
+    }
+   ]
+  },
+  "privacy": {
+   "titulo": "Privacy Policy and Data Processing Annex (DPA — Ley 25.326)",
+   "previos": [
+    "Effective date: December 26, 2026",
+    "Contact: support@eficron.com",
+    "This Policy explains how personal data related to the Eficron Service is processed."
+   ],
+   "secciones": [
+    {
+     "id": "who",
+     "titulo": "1. Who we are",
+     "bloques": [
+      {
+       "p": "This Policy explains how CHALLENPAY LLC (16192 Coastal Highway, Lewes, Delaware 19958, USA, commercially operating as Eficron — https://eficron.com, support@eficron.com) processes personal data related to the Service."
+      }
+     ]
+    },
+    {
+     "id": "roles",
+     "titulo": "2. Processing roles (Controller vs. Processor)",
+     "bloques": [
+      {
+       "ul": [
+        "Customer account and billing data: Eficron acts as Controller for contact, account, and billing data of the customer company. Card payments are processed by Stripe; Eficron does not store full card numbers or CVV codes.",
+        "Images, video, and alerts from the Customer's cameras: the Customer (business or company) is the sole Controller of the video-surveillance database. CHALLENPAY LLC (Eficron) acts exclusively as Processor on behalf of and under the instructions of the Customer (Argentina Ley 25.326, art. 25), processing images only to provide the Service.",
+        "Local partners / installers: if an authorized partner assists with configuration or L1 technical support, that partner acts as an authorized sub-processor subject to strict confidentiality duties."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "data",
+     "titulo": "3. What data is processed",
+     "bloques": [
+      {
+       "ul": [
+        "Account data: name, email, alert phone number (WhatsApp/email), legal name, and subscription status.",
+        "Camera data: frames/video fragments sent by connected cameras, generated alert clips, textual event descriptions, and technical system logs.",
+        "What is not processed by default: Eficron disables audio at ingest and prohibits facial recognition, extraction of biometric templates, and inference of sensitive data."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "subprocessors",
+     "titulo": "4. Sub-processors and international data transfers",
+     "bloques": [
+      {
+       "p": "To provide the Service, Eficron uses leading infrastructure and technology providers (\"Sub-processors\"):"
+      },
+      {
+       "ul": [
+        "Cloud hosting and compute: Amazon Web Services (AWS), United States.",
+        "Payments: Stripe, Inc.",
+        "Alert delivery: WhatsApp Business / Meta (subject to their own terms) and a transactional email provider.",
+        "AI APIs: Eficron does not sell images or use them to train third-party public models.",
+        "International transfer (Argentina — Ley 25.326, art. 12): the Customer acknowledges and authorizes that images and clips are processed on servers located in the United States. For operations subject to Argentina's Ley 25.326, this Annex incorporates the AAIP model contractual clauses for international transfer (Disposición 60-E/2016)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "retention",
+     "titulo": "5. Retention and deletion periods (minimization principle)",
+     "bloques": [
+      {
+       "ul": [
+        "Frames sent to AI inference: ephemeral; deleted immediately after analysis.",
+        "Alert clips and identifiable textual descriptions: retained for 15 days included in all plans, expandable to 30, 60, or 90 days depending on the contracted plan or extended retention add-on, then automatically deleted, except for specific retention requested by the Customer in connection with an incident or judicial requirement.",
+        "Aggregated anonymized metrics: statistics with no link to identifiable persons may be retained for historical reporting and Service improvement.",
+        "Service termination: when the account is cancelled or terminated, clips and associated data are permanently deleted within a maximum of 30 days."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "security",
+     "titulo": "6. Information security",
+     "bloques": [
+      {
+       "p": "Eficron implements encryption in transit (TLS) and at rest, least-privilege access control, logical isolation between customers, and access logging. In the event of a security incident affecting personal data in Eficron's custody, the Customer will be notified without undue delay (target: within 48–72 hours of confirmation)."
+      }
+     ]
+    },
+    {
+     "id": "customer-duties",
+     "titulo": "7. Customer obligations (Ley 25.326 / Video surveillance Annex)",
+     "bloques": [
+      {
+       "p": "Before activating any camera, the Customer undertakes, under its exclusive responsibility, to:"
+      },
+      {
+       "ul": [
+        "Place visible signage at entrances and filmed areas informing of video surveillance with automated analysis, the Controller's identity, purpose, rights channel, and reference to the AAIP (Disposición DNPDP 10/2015).",
+        "Deliver and collect written notice signed by staff detailing filmed areas, actual purposes (security and/or operational control), AI analysis, deletion periods, and access (Ley de Contrato de Trabajo 20.744, arts. 70–72).",
+        "Verify registration of the video-surveillance database with the AAIP if applicable.",
+        "Exclude bathrooms, locker rooms, private areas, and audio recording."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rights",
+     "titulo": "8. Data-subject rights and contact",
+     "bloques": [
+      {
+       "p": "Filmed persons may exercise rights of access, rectification, update, or deletion directly with the Customer (Controller). Eficron will technically assist the Customer in fulfilling those requests."
+      },
+      {
+       "p": "Eficron privacy contact: support@eficron.com."
+      },
+      {
+       "p": "In Argentina, the Agencia de Acceso a la Información Pública (AAIP) is the supervisory authority for Ley 25.326."
+      }
+     ]
+    }
+   ]
+  },
+  "refunds": {
+   "titulo": "Cancellation, Refunds, and Disputes Policy",
+   "previos": [
+    "Effective date: December 26, 2026",
+    "Contact: support@eficron.com",
+    "This Policy describes how Eficron B2B subscriptions may be cancelled, when refunds apply, and how billing disputes are handled."
+   ],
+   "secciones": [
+    {
+     "id": "entity",
+     "titulo": "1. Billing entity and contact",
+     "bloques": [
+      {
+       "p": "All charges for Eficron subscriptions (https://eficron.com) are processed in United States dollars (USD) by CHALLENPAY LLC (commercially operating under the name Eficron), 16192 Coastal Highway, Lewes, Delaware 19958, USA, through Stripe."
+      },
+      {
+       "p": "Billing support: support@eficron.com."
+      }
+     ]
+    },
+    {
+     "id": "cancel",
+     "titulo": "2. One-click cancellation — no lock-in",
+     "bloques": [
+      {
+       "ul": [
+        "No lock-in contracts or penalties: the Customer may cancel the subscription at any time, with one click from the Stripe Billing Portal available at app.eficron.com (or by requesting cancellation by email to support@eficron.com).",
+        "Effect of cancellation: cancellation stops future renewals immediately. The Customer retains full access to the Service until the last day of the monthly or annual cycle already paid."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "refunds",
+     "titulo": "3. Refund policy",
+     "bloques": [
+      {
+       "ul": [
+        "Monthly subscriptions and add-ons (Starter US$79, Pro US$119, Business US$199, add-on US$20): charged in advance at the start of each cycle. Once the monthly period has started, charges are not prorated for unused days.",
+        "Approved refund exceptions: Eficron will issue a full or proportional refund if there is: (1) a duplicate charge or verifiable technical billing error; or (2) a critical Service interruption solely attributable to Eficron that prevents use of the platform for more than 7 consecutive days without resolution after being reported to support@eficron.com.",
+        "Annual subscriptions: the Customer may request a full refund within the first 14 calendar days from the initial purchase if the Service did not meet the technical conditions disclosed and there was no abusive use. After that period, the Customer may cancel future renewal without a proportional refund of the current year.",
+        "Credit timing: approved refunds are processed through Stripe to the original payment method and typically post in 5 to 10 business days depending on the issuing bank."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "disputes",
+     "titulo": "4. Dispute and chargeback handling",
+     "bloques": [
+      {
+       "ul": [
+        "If the Customer does not recognize a charge or has a Service issue, the Customer must first write to support@eficron.com (target response time: 24 to 48 business hours) to resolve it directly and quickly.",
+        "If a chargeback is opened with the bank without prior contact, Eficron may temporarily suspend the account while the investigation lasts and submit to Stripe evidence of contracting, acceptance of /terms and /refunds, access logs, and actual use of the Service."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
